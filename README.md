@@ -1,6 +1,6 @@
 # Implementation-of-SARSA-Control-Algorithm-using-Gymnasium
-## Name: Ramesh Renuka
-## Reg.no: 212223240136
+## Name: Dharshan v
+## Reg.no: 212224240035
 ## Aim
 
 To implement the **SARSA control algorithm** using the Gymnasium `FrozenLake-v1` environment and learn an action-value function that helps the agent select better actions for reaching the goal state while avoiding holes.
